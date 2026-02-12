@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contatti — Gravewrought</title>
+  <meta name="description" content="Contatti booking/press e form mailto (statico)." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home Gravewrought">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2l2.4 5.2L20 9l-4 3.9.9 5.6L12 16.7 7.1 18.5l.9-5.6L4 9l5.6-1.8L12 2z"/>
+        </svg>
+      </span>
+      <span class="title">
+        <strong>GRAVEWROUGHT</strong>
+        <span>Death Metal · Tour 2026</span>
+      </span>
+    </a>
+
+    <nav class="navlinks" aria-label="Menu">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="tour.html">Tour</a>
+      <a class="" href="band.html">Band</a>
+      <a class="active" href="contatti.html">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span> <span>Contatti</span>
+    </div>
+
+    <h2 class="section-title">Booking / Press</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="pad">
+          <h3>Booking</h3>
+          <p class="muted">Per date e proposte: <a href="mailto:booking@gravewrought.com">booking@gravewrought.com</a></p>
+          <div class="meta"><span class="chip">📍 EU/IT</span><span class="chip">🗓️ 2026</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="pad">
+          <h3>Press</h3>
+          <p class="muted">Interviste e recensioni: <a href="mailto:press@gravewrought.com">press@gravewrought.com</a></p>
+          <div class="meta"><span class="chip">📰 Media</span><span class="chip">📸 Foto</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="pad">
+          <h3>Messaggio rapido</h3>
+          <p class="muted">Sito statico: invio via <em>mailto</em> (dipende dal client email).</p>
+          <form action="mailto:booking@gravewrought.com" method="post" enctype="text/plain">
+            <div>
+              <label for="nome">Nome</label>
+              <input id="nome" name="Nome" placeholder="Es. Venue / Promoter" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="Email" type="email" placeholder="Es. contatto@..." />
+            </div>
+            <div>
+              <label for="messaggio">Messaggio</label>
+              <textarea id="messaggio" name="Messaggio" placeholder="Scrivi qui..."></textarea>
+            </div>
+            <button class="btn primary" type="submit">Apri email →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+  <div class="container">
+    <div class="small">
+      <strong>GRAVEWROUGHT</strong> (demo) — booking: <a href="mailto:booking@gravewrought.com">booking@gravewrought.com</a> ·
+      press: <a href="mailto:press@gravewrought.com">press@gravewrought.com</a>
+    </div>
+    <div class="small" style="margin-top:8px">
+      © 2026 Gravewrought. Sito demo per esercitazione (HTML statico).
+    </div>
+  </div>
+</footer>
+</body>
+</html>
