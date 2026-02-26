@@ -1,5 +1,17 @@
+/*
+ Theme Name:   Gravewrought
+ Theme URI:    https://gravewrought.com
+ Author:       Gravewrought
+ Description:  Tema WordPress per band death metal con tour, pagine show, band e contatti.
+ Version:      1.0.0
+ License:      GNU General Public License v2 or later
+ License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+ Text Domain:  gravewrought
+ Tags:         music, dark, one-column, custom-menu, post-thumbnails
+*/
+
 /* =========================================================
-   DEATH METAL TOUR SITE — static HTML (no JS)
+   DEATH METAL TOUR SITE
    Look: blackened, distressed, sharp, high-contrast
    ========================================================= */
 
@@ -33,14 +45,12 @@ body{
   overflow-x:hidden;
 }
 
-/* subtle noise/texture */
 body:before{
   content:"";
   position:fixed;
   inset:0;
   pointer-events:none;
   background:
-    url("../assets/noise.svg"),
     repeating-linear-gradient(0deg, rgba(255,255,255,.025), rgba(255,255,255,.025) 1px, transparent 1px, transparent 6px);
   mix-blend-mode:overlay;
   opacity:.35;
@@ -113,8 +123,9 @@ header{
   flex-wrap:wrap;
   gap:12px;
   justify-content:flex-end;
+  list-style-type: none;
 }
-
+ 
 .navlinks a{
   padding: 8px 10px;
   border-radius: 999px;
@@ -143,17 +154,6 @@ header{
   border-bottom:1px solid var(--line);
   position:relative;
   overflow:hidden;
-}
-
-.hero:after{
-  content:"";
-  position:absolute;
-  inset:-2px;
-  background: url("../assets/grunge.svg");
-  background-size: cover;
-  opacity:.22;
-  mix-blend-mode:screen;
-  pointer-events:none;
 }
 
 .hero .wrap{
@@ -236,6 +236,7 @@ h1 .blood{
   font-size: .84rem;
   transition: transform .12s ease, background .12s ease, border-color .12s ease;
   box-shadow: 0 14px 30px rgba(0,0,0,.35);
+  cursor: pointer;
 }
 
 .btn:hover{ transform: translateY(-1px); border-color: rgba(183,255,0,.40); background: rgba(183,255,0,.06); }
@@ -438,6 +439,7 @@ main{padding: 18px 0 64px; position:relative; z-index:1;}
   font-weight: 800;
 }
 
+/* Form contatti */
 form{display:grid; gap:12px;}
 label{font-weight:900; letter-spacing:.06em; text-transform:uppercase; font-size:.82rem; color: rgba(243,240,234,.84);}
 input, textarea{
@@ -448,8 +450,36 @@ input, textarea{
   background: rgba(255,255,255,.03);
   color: var(--ink);
   outline:none;
+  font-family: inherit;
+  font-size: 1rem;
+}
+input:focus, textarea:focus{
+  border-color: rgba(194,10,10,.55);
+  background: rgba(194,10,10,.04);
 }
 textarea{min-height: 140px; resize: vertical;}
+
+/* Paginazione WP */
+.nav-links{
+  display:flex;
+  gap:10px;
+  margin-top:24px;
+  flex-wrap:wrap;
+}
+.page-numbers{
+  padding: 8px 14px;
+  border-radius: 10px;
+  border:1px solid rgba(243,240,234,.16);
+  background: rgba(255,255,255,.03);
+  color: rgba(243,240,234,.90);
+  font-weight:850;
+  font-size:.86rem;
+  letter-spacing:.04em;
+}
+.page-numbers.current{
+  border-color: rgba(194,10,10,.55);
+  background: rgba(194,10,10,.10);
+}
 
 footer{
   border-top:1px solid var(--line);
